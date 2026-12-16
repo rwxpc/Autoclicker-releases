@@ -1,0 +1,10 @@
+# 发布仓只保留版本信息文本；exe 一律通过 Release 附件分发
+*.exe
+*.zip
+*.7z
+*.bak
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
