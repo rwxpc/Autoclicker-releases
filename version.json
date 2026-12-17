@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "app": "自动点击工具（图识别与坐标点击）",
-  "latest_version": "5.15",
-  "tag": "v5.15",
+  "latest_version": "5.16",
+  "tag": "v5.16",
   "release_date": "2026-12-17",
-  "exe_name": "AutoClicker_V5.15.exe",
-  "exe_size": 47898558,
-  "sha256": "38dacce20a360dc39253258b0c1fdf1a66c55e687aff068568d66f87ed014722",
-  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.15/AutoClicker_V5.15.exe",
-  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.15",
+  "exe_name": "AutoClicker_V5.16.exe",
+  "exe_size": 47898638,
+  "sha256": "289ea498458499000444e22b3c950d5a2efe84bb6dc9b8ca85d8aee35250cf21",
+  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.16/AutoClicker_V5.16.exe",
+  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.16",
   "api_latest": "https://api.github.com/repos/rwxpc/Autoclicker-releases/releases/latest",
   "changelog": [
-    "「＋ 添加时间段」按钮宽度与「高级设置」一致（占满所在分组）",
-    "「▶ 开始执行」按钮改为红色底（含 hover/pressed/禁用态）",
-    "新增条件触发弹窗：条件超过 2 个、任务超过 4 个时右侧出滚动条，弹窗高度封顶",
-    "版本号四处同步至 V5.15；exe 版本资源 5.15.0.0；V4.7~V5.14 既有功能无回归"
+    "「新增条件触发」弹窗默认加宽到 980px（按屏幕缩放），各编辑行所有列完整显示不裁切",
+    "弹窗打开即以加宽尺寸显示；滚动条与高度封顶规则沿用 V5.15",
+    "版本号四处同步至 V5.16；exe 版本资源 5.16.0.0；V4.7~V5.15 既有功能无回归"
   ],
   "source_repo": "rwxpc/Autoclicker (private)",
   "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + .exe 附件下载）；本文件为同步维护的版本信息镜像，供人工查阅与将来扩展。"
