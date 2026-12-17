@@ -1,20 +1,21 @@
 {
   "schema": 1,
   "app": "自动点击工具（图识别与坐标点击）",
-  "latest_version": "5.10",
-  "tag": "v5.10",
-  "release_date": "2026-12-16",
-  "exe_name": "AutoClicker_V5.10.exe",
-  "exe_size": 47886641,
-  "sha256": "fe811181a1c9be6fe8f0032317dade1f4093f199d021c708db09175c31f9e5fc",
-  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.10/AutoClicker_V5.10.exe",
-  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.10",
+  "latest_version": "5.11",
+  "tag": "v5.11",
+  "release_date": "2026-12-17",
+  "exe_name": "AutoClicker_V5.11.exe",
+  "exe_size": 47895566,
+  "sha256": "aba0ae0fd26e0c20134fb0a0ce3bea32e270847dbc193248e1bf553f3d301fa8",
+  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.11/AutoClicker_V5.11.exe",
+  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.11",
   "api_latest": "https://api.github.com/repos/rwxpc/Autoclicker-releases/releases/latest",
   "changelog": [
-    "源码仓改为私有，版本信息与 exe 只经本发布仓分发",
-    "检查更新地址改指本仓 releases/latest，下载取 .exe 附件（无附件回退 Release 页面）",
-    "版本号同步四处；exe 版本资源 5.10.0.0",
-    "V4.7~V5.9 既有功能无回归"
+    "左下定时执行改为多时间段设置（时间段1、时间段2…编号/启用/起止/删除），执行取并集",
+    "步骤列表新增「执行时间段」列、条件触发对话框新增「执行时间段」条目，默认不选中=不受限",
+    "热键设置/字体调整/增强功能/检查更新四个模块纳入高级设置；去掉热键提示文字",
+    "主窗口加宽至 1480、高级设置窗口加高至 520，保证新增选项完整显示",
+    "版本号同步四处；exe 版本资源 5.11.0.0；V4.7~V5.10 既有功能无回归"
   ],
   "source_repo": "rwxpc/Autoclicker (private)",
   "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + .exe 附件下载）；本文件为同步维护的版本信息镜像，供人工查阅与将来扩展。"
