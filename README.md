@@ -31,7 +31,8 @@ rwxpc/Autoclicker (private)            rwxpc/Autoclicker-releases (public)
 │ 自动点击工具V3.1_源码.py  │          │ version.json / CHANGELOG.md    │
 │ _build_release.py         │  构建→   │ README.md / .gitignore         │
 │ README / 说明 / docs      │  ──────> │ Releases: tag + 更新日志 + exe │
-│ tag v5.8 / v5.9 (历史)    │  发布→   │ tag v5.10 / v5.11 / v5.12 ...  │
+│ tag v5.8 / v5.9 (历史)    │  发布→   │ tag v5.10 / v5.11 / v5.12 /    │
+│ v5.13 ...                     │
 └──────────────────────────┘          └────────────────────────────────┘
        仅开发者可见                          匿名可读、程序可读
 ```

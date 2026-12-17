@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "app": "自动点击工具（图识别与坐标点击）",
-  "latest_version": "5.12",
-  "tag": "v5.12",
+  "latest_version": "5.13",
+  "tag": "v5.13",
   "release_date": "2026-12-17",
-  "exe_name": "AutoClicker_V5.12.exe",
-  "exe_size": 47896654,
-  "sha256": "9aa528bea9c7caa5f1bdc14ca7f68245b46a779a491c27b7d855b65c25face46",
-  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.12/AutoClicker_V5.12.exe",
-  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.12",
+  "exe_name": "AutoClicker_V5.13.exe",
+  "exe_size": 47897684,
+  "sha256": "f7b160e9df09ea4be42c6b7120a9738289c8f23f79c659d8b41e9bd5b319fc0d",
+  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.13/AutoClicker_V5.13.exe",
+  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.13",
   "api_latest": "https://api.github.com/repos/rwxpc/Autoclicker-releases/releases/latest",
   "changelog": [
-    "主窗口收窄至 1280（最小 1000）；步骤表中间 6 列列宽压到极致，执行时间段列加宽",
-    "修复时间段编号删除后不回收：编号始终从 1 连续排列、按添加顺序递补",
-    "删除后自动同步步骤列表与条件触发的时间段引用（被删编号自动解除绑定）",
-    "加载旧版不连续编号配置时自动连续化并同步引用",
-    "版本号同步四处；exe 版本资源 5.12.0.0；V4.7~V5.11 既有功能无回归"
+    "「启用偏移/启动随机延迟」总开关与步骤列表两列双向全同步（含步骤属性对话框与配置加载）",
+    "随机延迟最低值/最高值写入每步，使设置真正生效",
+    "修复「接受偏移」窄列对勾被裁切不可见",
+    "高级设置弹窗高度 520→490，WINDOW_DEFAULTS_VERSION 升到 6 迁移旧尺寸",
+    "版本号同步四处；exe 版本资源 5.13.0.0；V4.7~V5.12 既有功能无回归"
   ],
   "source_repo": "rwxpc/Autoclicker (private)",
   "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + .exe 附件下载）；本文件为同步维护的版本信息镜像，供人工查阅与将来扩展。"
