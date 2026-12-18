@@ -34,8 +34,8 @@ rwxpc/Autoclicker (private)            rwxpc/Autoclicker-releases (public)
 │ 自动点击工具V3.1_源码.py  │          │ version.json / CHANGELOG.md    │
 │ _build_release.py         │  构建→   │ README.md / .gitignore         │
 │ README / 说明 / docs      │  ──────> │ Releases: tag + 更新日志 + exe │
-│ tag v5.8 / v5.9 (历史)    │  发布→   │ tag v5.10 ... v5.19            │
-│ v5.19 for-win10 / for-win7   │
+│ tag v5.8 / v5.9 (历史)    │  发布→   │ tag v5.10 ... v5.20            │
+│ v5.20 for-win10 / for-win7   │
 └──────────────────────────┘          └────────────────────────────────┘
        仅开发者可见                          匿名可读、程序可读
 ```
@@ -49,7 +49,7 @@ rwxpc/Autoclicker (private)            rwxpc/Autoclicker-releases (public)
 
 ## 版本信息约定
 
-- tag 形如 `v5.19`，与 exe 文件说明中的 `Vx.y`、版本资源 `x.y.0.0` 一致；同一 tag 下用 `for-win10` / `for-win7` 区分两个专用附件，Win7 版 exe 的标题、托盘、互斥锁与文件说明也带 `for-win7`。
+- tag 形如 `v5.20`，与 exe 文件说明中的 `Vx.y`、版本资源 `x.y.0.0` 一致；同一 tag 下用 `for-win10` / `for-win7` 区分两个专用附件，Win7 版 exe 的标题、托盘、互斥锁与文件说明也带 `for-win7`。
 - 程序用 tag 的 `tag_name` 归一化为 `(主, 次)` 与本机窗口标题里的 `Vx.y` 比对；相等显示「已是最新版」，不等显示「有新版本」。
 - 下载链接优先取 Release `assets` 中与自身版本匹配的 `.exe` 的 `browser_download_url`：Win7 专用版只取含 `_Win7` 的附件，主线只取不含 `_Win7` 的原版附件；若无匹配附件则回退到 Release 页面 `html_url`。
 - 请求带 10 秒超时，子线程执行 + 信号回主线程，不阻塞界面；失败显示「检查更新失败，点击重试」。
