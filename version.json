@@ -1,41 +1,41 @@
 {
   "schema": 1,
   "app": "自动点击工具（图识别与坐标点击）",
-  "latest_version": "5.18",
-  "tag": "v5.18",
+  "latest_version": "5.19",
+  "tag": "v5.19",
   "release_date": "2026-12-18",
-  "exe_name": "AutoClicker_V5.18.exe",
-  "exe_size": 48317727,
-  "sha256": "2277cbd65d54babb84587adb85160d5bc8a1662ca5c0f91a4b8e4e495c546760",
-  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.18/AutoClicker_V5.18.exe",
-  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.18",
+  "exe_name": "AutoClicker_V5.19.exe",
+  "exe_size": 48318595,
+  "sha256": "2d42b50c1aba1f8a3385051e2bc0a3fccfa2e5b990633dd55bf3dcaabcf4cf51",
+  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.19/AutoClicker_V5.19.exe",
+  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.19",
   "api_latest": "https://api.github.com/repos/rwxpc/Autoclicker-releases/releases/latest",
   "variants": {
     "for-win10": {
-      "asset": "AutoClicker_V5.18.exe",
-      "exe_size": 48317727,
-      "sha256": "2277cbd65d54babb84587adb85160d5bc8a1662ca5c0f91a4b8e4e495c546760",
-      "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.18/AutoClicker_V5.18.exe",
+      "asset": "AutoClicker_V5.19.exe",
+      "exe_size": 48318595,
+      "sha256": "2d42b50c1aba1f8a3385051e2bc0a3fccfa2e5b990633dd55bf3dcaabcf4cf51",
+      "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.19/AutoClicker_V5.19.exe",
       "platforms": "Windows 10 / 11",
       "runtime": "Python 3.13",
-      "identifier": "V5.18"
+      "identifier": "V5.19"
     },
     "for-win7": {
-      "asset": "AutoClicker_V5.18_Win7.exe",
-      "exe_size": 76364484,
-      "sha256": "c543e8dc7c7552f43b00ba87d27e11dd8d52b82e0b6861baa87dc693125d12ed",
-      "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.18/AutoClicker_V5.18_Win7.exe",
+      "asset": "AutoClicker_V5.19_Win7.exe",
+      "exe_size": 76364572,
+      "sha256": "c23056043d2b9cb77590fa584f2804dcd7fea39e6a8d186c7659205e27101b4b",
+      "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.19/AutoClicker_V5.19_Win7.exe",
       "platforms": "Windows 7 SP1 (+ KB2533623 / UCRT)",
       "runtime": "Python 3.8",
-      "identifier": "V5.18 for-win7"
+      "identifier": "V5.19 for-win7"
     }
   },
   "changelog": [
-    "空间液态光学 × 水滴表面张力：0.20s 中心锚定原位缩放 + 淡入过渡，落地帧零重影",
-    "材质层次：径向光晕渐变底色、分组框双描边内高光、按钮渐变/悬停/按压、输入框聚焦高亮",
-    "交互自然度：统一 200ms OutCubic 收尾；13 个对话框统一接入过渡，功能/布局/尺寸契约不变",
-    "版本号四处同步至 V5.18；exe 版本资源 5.18.0.0；V4.7~V5.17 既有功能无回归"
+    "移除步骤列表/条件触发里模块级「接受偏移」「接受随机延迟」，改由高级设置统一开关",
+    "步骤列表与条件新增「执行次数」（默认无限，上限 99999），达到次数后自动失效/跳过",
+    "条件/任务行重排标签与控件宽度，980px 弹窗完整显示",
+    "版本号同步至 V5.19；exe 版本资源 5.19.0.0；V4.7~V5.18 既有功能无回归"
   ],
   "source_repo": "rwxpc/Autoclicker (private)",
-  "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + 按版本匹配的 .exe 附件下载）；同一 tag 下用 for-win10 / for-win7 区分两个专用附件；本文件为同步维护的版本信息镜像。"
+  "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + 按版本匹配的 .exe 附件下载）；同一 tag 下用 for-win10 / for-win7 区分两个专用附件。"
 }
