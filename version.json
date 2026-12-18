@@ -1,20 +1,41 @@
 {
   "schema": 1,
   "app": "自动点击工具（图识别与坐标点击）",
-  "latest_version": "5.16",
-  "tag": "v5.16",
-  "release_date": "2026-12-17",
-  "exe_name": "AutoClicker_V5.16.exe",
-  "exe_size": 47898638,
-  "sha256": "289ea498458499000444e22b3c950d5a2efe84bb6dc9b8ca85d8aee35250cf21",
-  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.16/AutoClicker_V5.16.exe",
-  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.16",
+  "latest_version": "5.17",
+  "tag": "v5.17",
+  "release_date": "2026-12-18",
+  "exe_name": "AutoClicker_V5.17.exe",
+  "exe_size": 48315308,
+  "sha256": "8449048351962bcb30d8d3556e36b0518fee312050afdcbe8bf1dc5f540b40b5",
+  "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.17/AutoClicker_V5.17.exe",
+  "release_url": "https://github.com/rwxpc/Autoclicker-releases/releases/tag/v5.17",
   "api_latest": "https://api.github.com/repos/rwxpc/Autoclicker-releases/releases/latest",
+  "variants": {
+    "for-win10": {
+      "asset": "AutoClicker_V5.17.exe",
+      "exe_size": 48315308,
+      "sha256": "8449048351962bcb30d8d3556e36b0518fee312050afdcbe8bf1dc5f540b40b5",
+      "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.17/AutoClicker_V5.17.exe",
+      "platforms": "Windows 10 / 11",
+      "runtime": "Python 3.13",
+      "identifier": "V5.17"
+    },
+    "for-win7": {
+      "asset": "AutoClicker_V5.17_Win7.exe",
+      "exe_size": 76364241,
+      "sha256": "31a5889798f535e8ba3b44dc15d7619f4f66b3ec763e87d457a810a6c648695d",
+      "download_url": "https://github.com/rwxpc/Autoclicker-releases/releases/download/v5.17/AutoClicker_V5.17_Win7.exe",
+      "platforms": "Windows 7 SP1 (+ KB2533623 / UCRT)",
+      "runtime": "Python 3.8",
+      "identifier": "V5.17 for-win7"
+    }
+  },
   "changelog": [
-    "「新增条件触发」弹窗默认加宽到 980px（按屏幕缩放），各编辑行所有列完整显示不裁切",
-    "弹窗打开即以加宽尺寸显示；滚动条与高度封顶规则沿用 V5.15",
-    "版本号四处同步至 V5.16；exe 版本资源 5.16.0.0；V4.7~V5.15 既有功能无回归"
+    "全面启用新图标（绿箭头 / 粉圆环），exe 文件图标、窗口与托盘图标同步更新",
+    "发行 for-win10 与 for-win7 两个专用版本，Win7 版标识带 for-win7",
+    "检查更新按版本锁定附件，Win7 版只取 AutoClicker_Vx.y_Win7.exe",
+    "版本号四处同步至 V5.17；exe 版本资源 5.17.0.0；V4.7~V5.16 既有功能无回归"
   ],
   "source_repo": "rwxpc/Autoclicker (private)",
-  "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + .exe 附件下载）；本文件为同步维护的版本信息镜像，供人工查阅与将来扩展。"
+  "note": "程序以 GitHub Releases API 为唯一权威来源（tag_name 比对 + 按版本匹配的 .exe 附件下载）；同一 tag 下用 for-win10 / for-win7 区分两个专用附件；本文件为同步维护的版本信息镜像，供人工查阅与将来扩展。"
 }
